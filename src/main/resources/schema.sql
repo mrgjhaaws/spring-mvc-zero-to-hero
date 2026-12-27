@@ -1,0 +1,9 @@
+CREATE TABLE book (
+    id    BIGINT AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(200) NOT NULL
+);
+CREATE TABLE author (
+    id        BIGINT AUTO_INCREMENT PRIMARY KEY,
+    book_id   BIGINT NOT NULL REFERENCES book(id),
+    full_name VARCHAR(100) NOT NULL
+);

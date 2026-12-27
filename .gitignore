@@ -1,0 +1,19 @@
+# Maven
+target/
+
+# Java
+*.class
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Environment and secrets
+.env
+*.properties.local
+
+# OS
+.DS_Store
+Thumbs.db
